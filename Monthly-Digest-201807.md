@@ -1,0 +1,460 @@
+# ArcBlock Engineering Monthly Digest 201807
+
+> Generated on 2018-08-02 13:40
+
+## Summary
+
+* Pushed **100** commits, which are all merge commits
+* Added **20409** lines of code, and deleted **26062**
+* Created **206** pull requests, merged **205**
+* Resolved and closed **216** issues
+* Crafted and deployed **144** internal releases
+
+## Repo Details
+
+| Repo Name                       | Commits | Code Changes  | Pull Requests            | Issues    |
+| ------------------------------- | ------- | ------------- | ------------------------ | --------- |
+| ArcBlock/arc-ocap-service       | 11      | +3052, -3707  | 30 (30 merged, 0 active) | closed 30 |
+| ArcBlock/arc-ocap-playground    | 12      | +5274, -14226 | 27 (27 merged, 0 active) | closed 28 |
+| ArcBlock/goldorin               | 8       | +3184, -494   | 26 (26 merged, 0 active) | closed 26 |
+| ArcBlock/arc-infra-ansible      | 6       | +593, -304    | 19 (19 merged, 0 active) | closed 19 |
+| ArcBlock/GitCMS                 | 3       | +80, -43      | 15 (15 merged, 0 active) | closed 16 |
+| ArcBlock/arcblock-android-sdk   | 17      | +2186, -916   | 15 (15 merged, 0 active) | closed 15 |
+| ArcBlock/accelerator            | 6       | +704, -15     | 14 (14 merged, 0 active) | closed 15 |
+| ArcBlock/arcblock-ios-sdk       | 15      | +4431, -6158  | 12 (12 merged, 0 active) | closed 12 |
+| ArcBlock/arc-infra-staging      | 2       | +57, -24      | 10 (10 merged, 0 active) | closed 12 |
+| ArcBlock/website_dev            | 4       | +39, -38      | 10 (9 merged, 1 active)  | closed 12 |
+| ArcBlock/arcblock_website_theme | 7       | +611, -50     | 9 (9 merged, 0 active)   | closed 11 |
+| ArcBlock/arc-infra-modules      | 1       | +29, -16      | 8 (8 merged, 0 active)   | closed 9  |
+| ArcBlock/arc-exchange-data      | 5       | +109, -17     | 5 (5 merged, 0 active)   | closed 5  |
+| ArcBlock/arc-data               | 1       | +27, -40      | 4 (4 merged, 0 active)   | closed 4  |
+| ArcBlock/arc-block-indexer      | 2       | +33, -14      | 2 (2 merged, 0 active)   | closed 2  |
+
+## Activity Details
+
+### Merged Pull Requests
+
+- [arc-ocap-service] put socket under /api(#71) 07-31
+- [arc-ocap-service] put playground under /api(#70) 07-31
+- [arc-ocap-service] support phoenix and subscription(#69) 07-31
+- [arc-ocap-service] fix nil result(#68) 07-30
+- [arc-ocap-service] fix query issues(#67) 07-30
+- [arc-ocap-service] allow retrieving contract tx by contract addr.(#66) 07-30
+- [arc-ocap-service] fix block height(#65) 07-30
+- [arc-ocap-service] support contract tx query(#64) 07-30
+- [arc-ocap-service] support basic eth functions(#63) 07-29
+- [arc-ocap-service] using arcblock logo in ocap docs(#62) 07-29
+- [arc-ocap-service] use deps 0.2.1(#61) 07-24
+- [arc-ocap-service] use mix deps.(#60) 07-23
+- [arc-ocap-service] use latest utility belt(#59) 07-23
+- [arc-ocap-service] Remove ocap_gen and use arc-ocap-schema to generate codes.(#58) 07-23
+- [arc-ocap-service] fix empty block issue(#57) 07-21
+- [arc-ocap-service] use newly generated resolver name(#56) 07-20
+- [arc-ocap-service] Enable more fields in queries: miner, reward, medianTime and so on.(#55) 07-14
+- [arc-ocap-service] Feature/ch530/fix account query issue(#54) 07-12
+- [arc-ocap-service] fix from_height, from_index query order issue(#53) 07-10
+- [arc-ocap-service] use SCALAR type for datetime(#52) 07-10
+- [arc-ocap-service] fix fees_overweight(#51) 07-09
+- [arc-ocap-service] fix type issue and lint errors(#50) 07-09
+- [arc-ocap-service] use rpm2cpio(#49) 07-09
+- [arc-ocap-service] starting from 0.18.0, github release shall be usable(#48) 07-09
+- [arc-ocap-service] fix concache name(#47) 07-08
+- [arc-ocap-service] fix goldorin version(#46) 07-08
+- [arc-ocap-service] send query metrics to datadog(#45) 07-08
+- [arc-ocap-service] fix input/output issue(#44) 07-08
+- [arc-ocap-service] use goldorin for all queries.(#43) 07-08
+- [arc-ocap-service] Feature/ch478/use aodl for ocap service(#42) 07-06
+- [arc-ocap-playground] ethereum support(#71) 07-31
+- [arc-ocap-playground] Integrate storybook for styling guide(#69) 07-31
+- [arc-ocap-playground] open documentation link in new tab(#62) 07-30
+- [arc-ocap-playground] add docs link in menu(#60) 07-30
+- [arc-ocap-playground] Revert "Revert "Integrate swift codegen with playbook""(#57) 07-30
+- [arc-ocap-playground] Revert "Integrate swift codegen with playbook"(#56) 07-26
+- [arc-ocap-playground] Integrate swift codegen with playbook(#55) 07-26
+- [arc-ocap-playground] separate playground and playbook(#54) 07-26
+- [arc-ocap-playground] Custom ui for graphiql and some tweaks(#53) 07-19
+- [arc-ocap-playground] Always use latest playbook data from sever(#52) 07-18
+- [arc-ocap-playground] refactor: using styled-components(#50) 07-18
+- [arc-ocap-playground] support old playbook format(#49) 07-17
+- [arc-ocap-playground] refined playbook ui/ux(#48) 07-16
+- [arc-ocap-playground] fix browser tab frozen bug(#47) 07-11
+- [arc-ocap-playground] disable raven error reporting temporaly for debugging(#46) 07-11
+- [arc-ocap-playground] Improve chart view interactity and sizing(#45) 07-11
+- [arc-ocap-playground] visualize transactions using sankey diagram(#44) 07-10
+- [arc-ocap-playground] bump version(#43) 07-09
+- [arc-ocap-playground] improve tableview/tooltip basic block list visual(#41) 07-09
+- [arc-ocap-playground] add unit tests(#38) 07-04
+- [arc-ocap-playground] update google analytics integration to track client side page navigation and events(#37) 07-04
+- [arc-ocap-playground] optimize table view(#36) 07-05
+- [arc-ocap-playground] update eslint command to forbidden warnings(#35) 07-03
+- [arc-ocap-playground] use axios to replace fetch(#34) 07-03
+- [arc-ocap-playground] improve error logging(#33) 07-03
+- [arc-ocap-playground] improve error logging(#32) 07-03
+- [arc-ocap-playground] refactor: use arrow functions to replace manul function bindings(#31) 07-03
+- [goldorin] provide field context for field resolver(#26) 07-29
+- [goldorin] move dynamic module out and update elixir(#25) 07-27
+- [goldorin] allow table name for type(#24) 07-24
+- [goldorin] support trigger(#23) 07-24
+- [goldorin] use mix deps(#22) 07-23
+- [goldorin] support autogenerate key and some utility functions(#21) 07-23
+- [goldorin] remove unrelated functions(#20) 07-23
+- [goldorin] purify goldorin - removed unrelated functions to utility belt(#19) 07-23
+- [goldorin] generate unique_constaint and make the required constraint correct.(#18) 07-22
+- [goldorin] support upload and smallint(#17) 07-22
+- [goldorin] support smallint and upload(#16) 07-21
+- [goldorin] Auto generate changeset method.(#15) 07-21
+- [goldorin] goldorin shall generate better resolver names(#14) 07-20
+- [goldorin] shall remove empty schema when creating it(#13) 07-16
+- [goldorin] support mutation and subscription(#12) 07-16
+- [goldorin] fix repo one issue(#11) 07-12
+- [goldorin] support creating db only data types(#10) 07-12
+- [goldorin] should not limit final result(#9) 07-10
+- [goldorin] use datatime as scalar type(#8) 07-10
+- [goldorin] put query name into metadata(#7) 07-08
+- [goldorin] generate resolver for field(#6) 07-08
+- [goldorin] function list shall be unique(#5) 07-07
+- [goldorin] Bugfix/ocap bugs(#4) 07-06
+- [goldorin] Feature/make page info default(#3) 07-06
+- [goldorin] support basic gql query functionalities(#2) 07-05
+- [goldorin] support all existing code generation methods.(#1) 07-05
+- [arc-infra-ansible] support ocap service phoenix version(#50) 07-31
+- [arc-infra-ansible] Bake AMI for block listener(#49) 07-31
+- [arc-infra-ansible] allow node auto connect(#48) 07-31
+- [arc-infra-ansible] support eth rpc(#47) 07-30
+- [arc-infra-ansible] fix auth service deployment issues(#46) 07-28
+- [arc-infra-ansible] support auth service(#45) 07-26
+- [arc-infra-ansible] Add ocap playbook deploy script(#44) 07-26
+- [arc-infra-ansible] Add boto package to ansible script(#43) 07-20
+- [arc-infra-ansible] support airflow(#42) 07-17
+- [arc-infra-ansible] use when rather than run_once(#41) 07-10
+- [arc-infra-ansible] create sentry release(#40) 07-09
+- [arc-infra-ansible] do not build from source, use the github release assets after v0.18.1 for ocap_service(#39) 07-09
+- [arc-infra-ansible] support pre_build hook(#38) 07-08
+- [arc-infra-ansible] Bug/ch486/ocap cert cannot be recognized(#37) 07-06
+- [arc-infra-ansible] update exchange ip(#36) 07-04
+- [arc-infra-ansible] support clearing nginx cache after ocap deployment(#35) 07-04
+- [arc-infra-ansible] Deploy block-indexer for Ethereum.(#34) 07-04
+- [arc-infra-ansible] fix redirect(#33) 07-03
+- [arc-infra-ansible] serve the docs(#32) 07-01
+- [GitCMS] CoinVoice Interview(#41) 07-31
+- [GitCMS] Tech Q&A 0725(#40) 07-31
+- [GitCMS] News ding lei onboard(#39) 07-31
+- [GitCMS] Welcome to the world of blockchain(#38) 07-31
+- [GitCMS] The English version of PR release of OCAP Playground(#37) 07-28
+- [GitCMS] Update Q&A Image(#36) 07-25
+- [GitCMS] Tech q&a0718(#35) 07-25
+- [GitCMS] Blockchain star award(#34) 07-25
+- [GitCMS] 文件名称修正(#33) 07-20
+- [GitCMS] 彭博社报道(#32) 07-20
+- [GitCMS] 链闻活动预告(#31) 07-20
+- [GitCMS] eventDate, eventName parament added in event post frontmatter(#30) 07-19
+- [GitCMS] 7月11日技术问答记录(#29) 07-19
+- [GitCMS] OCAP全球巡讲启动(#28) 07-19
+- [GitCMS] 越南活动快讯(#27) 07-11
+- [arcblock-android-sdk] make corekitpagedviewmodel be used easier.(#21) 07-25
+- [arcblock-android-sdk] add data mapper and support hanle repeat list data with diffutil.(#20) 07-20
+- [arcblock-android-sdk] write corekit readme_cn(#19) 07-19
+- [arcblock-android-sdk] enable corekit viewmodel init with default abcorekitclient(#18) 07-16
+- [arcblock-android-sdk] abstract a datasource object for corekit with livedata and viewmodel(#17) 07-16
+- [arcblock-android-sdk] query support page.(#16) 07-12
+- [arcblock-android-sdk] fix make doc breaks.(#15) 07-12
+- [arcblock-android-sdk] add more page for android sdk demo.(#14) 07-12
+- [arcblock-android-sdk] add coverage report for android.(#13) 07-09
+- [arcblock-android-sdk] add ui test for android.(#12) 07-09
+- [arcblock-android-sdk] enable ssl for android https request.(#11) 07-09
+- [arcblock-android-sdk] add funny queries to corekit.(#10) 07-06
+- [arcblock-android-sdk] make sdk demo implementation s3 maven repo(#9) 07-04
+- [arcblock-android-sdk] test upload library to s3.(#8) 07-03
+- [arcblock-android-sdk] sync new btc schema.json and add abcorekitclient to the library.(#7) 07-03
+- [accelerator] Update 07-26-2018.md(#59) 07-27
+- [accelerator] fix upload video issue(#58) 07-28
+- [accelerator] update slides for 7/19(#57) 07-20
+- [accelerator] Update 07-19-2018.md(#56) 07-20
+- [accelerator] BBL for introduction of spark(#55) 07-20
+- [accelerator] add arcblock 101 slide(#54) 07-17
+- [accelerator] add 2018 internet report(#53) 07-16
+- [accelerator] Update 07-12-2018.md(#52) 07-16
+- [accelerator] Chore/add slides(#51) 07-06
+- [accelerator] Update 07-05-2018.md(#50) 07-06
+- [accelerator] add playground tech debts todo list(#49) 07-04
+- [accelerator] Rename ADDL to ATDL and add more details.(#48) 07-04
+- [accelerator] add Q318 roadmap draft(#47) 07-04
+- [accelerator] add writing slide(#46) 07-03
+- [arcblock-ios-sdk] provide convinient initializer in ABSDKClient(#23) 07-30
+- [arcblock-ios-sdk] update corekit document(#22) 07-27
+- [arcblock-ios-sdk] provide error handling interface(#21) 07-23
+- [arcblock-ios-sdk] support calculate row changes for tableview/collection to update dynamically(#20) 07-20
+- [arcblock-ios-sdk] complete the demo with richest account query support(#19) 07-19
+- [arcblock-ios-sdk] codegen supports pagination(#18) 07-17
+- [arcblock-ios-sdk] more pagination support in demo(#17) 07-13
+- [arcblock-ios-sdk] fix paged data source bugs(#16) 07-12
+- [arcblock-ios-sdk] add pagination support(#15) 07-12
+- [arcblock-ios-sdk] add block detail and transaction detail page to demo(#14) 07-11
+- [arcblock-ios-sdk] migrate data sources to depend on ABSDKClient(#13) 07-09
+- [arcblock-ios-sdk] implement ABSDKClient with apollo(#12) 07-02
+- [arc-infra-staging] kinesis for analytics event(#33) 07-28
+- [arc-infra-staging] support service vpc and blockchain vpc peering and allow service vpc to access blockchain vpc(#32) 07-28
+- [arc-infra-staging] add auth service(#31) 07-28
+- [arc-infra-staging] add runscope terraform support(#30) 07-25
+- [arc-infra-staging] add beijing office ip(#29) 07-17
+- [arc-infra-staging] add sangsang(#28) 07-15
+- [arc-infra-staging] use correct airflow ami(#27) 07-13
+- [arc-infra-staging] support airflow(#26) 07-13
+- [arc-infra-staging] added tags to basic-server(#24) 07-03
+- [arc-infra-staging] Add module for Ethereum indexer.(#22) 07-03
+- [website_dev] update dependencies(#158) 07-31
+- [website_dev] add tiltle and descripition in some pages for metadata(#157) 07-31
+- [website_dev] update dependency version(#156) 07-28
+- [website_dev] integrate with theme build pipeline(#153) 07-26
+- [website_dev] adding engineering blog(#152) 07-20
+- [website_dev] adding haloblock as partner(#149) 07-06
+- [website_dev] put ocap-playground link in original text(#148) 07-05
+- [website_dev] update screenshort for ocap content(#146) 07-03
+- [website_dev] update ocap-playground content for multi image in image_hero(#144) 07-01
+- [arcblock_website_theme] fix feature section image erro in ch lang(#95) 07-31
+- [arcblock_website_theme] code refactor(#94) 07-28
+- [arcblock_website_theme] improve website performance(#93) 07-26
+- [arcblock_website_theme] i18n ch.yaml update(#91) 07-19
+- [arcblock_website_theme] event-calendar section added in partial(#90) 07-19
+- [arcblock_website_theme] fix mobile view in sidebar_doc,  add sidebar_apidoc(#89) 07-19
+- [arcblock_website_theme] single event template added(#88) 07-11
+- [arcblock_website_theme] put ocap-playground link in original text(#87) 07-05
+- [arcblock_website_theme] add 3 image option in ocap-playground page image_hero(#86) 07-01
+- [arc-infra-modules] add kinesis support(#33) 07-28
+- [arc-infra-modules] allow service vpc to access blockchain vpc(#32) 07-28
+- [arc-infra-modules] reorg the security groups(#31) 07-26
+- [arc-infra-modules] support auth service(#30) 07-25
+- [arc-infra-modules] add runscope terrraform and ocap-api-test(#29) 07-25
+- [arc-infra-modules] provision airflow service(#28) 07-13
+- [arc-infra-modules] added tags to basic-server(#27) 07-03
+- [arc-infra-modules] Add module for Ethereum Indexer.(#26) 07-01
+- [arc-exchange-data] changed datadog tags format(#16) 07-06
+- [arc-exchange-data] added datadog tags(#15) 07-06
+- [arc-exchange-data] updated datadog tags(#14) 07-06
+- [arc-exchange-data] fixed datadog tags issue(#13) 07-06
+- [arc-exchange-data] sent metrics to datadog(#12) 07-05
+- [arc-data] Fix inconsistency in data examples(#5) 07-14
+- [arc-data] add more events(#4) 07-10
+- [arc-data] Data event definition and examples(#3) 07-10
+- [arc-data] Add the complete defnition for data event and the first example(#2) 07-03
+- [arc-block-indexer] Execute mix local.hex when build stating/prod(#5) 07-03
+- [arc-block-indexer] Change the type of difficulty and totalDifficulty to integer(#4) 07-03
+
+### Closed Issues
+
+- [arc-ocap-service] put socket under /api(#71) 07-31
+- [arc-ocap-service] put playground under /api(#70) 07-31
+- [arc-ocap-service] support phoenix and subscription(#69) 07-31
+- [arc-ocap-service] fix nil result(#68) 07-30
+- [arc-ocap-service] fix query issues(#67) 07-30
+- [arc-ocap-service] allow retrieving contract tx by contract addr.(#66) 07-30
+- [arc-ocap-service] fix block height(#65) 07-30
+- [arc-ocap-service] support contract tx query(#64) 07-30
+- [arc-ocap-service] support basic eth functions(#63) 07-29
+- [arc-ocap-service] using arcblock logo in ocap docs(#62) 07-29
+- [arc-ocap-service] use deps 0.2.1(#61) 07-24
+- [arc-ocap-service] use mix deps.(#60) 07-23
+- [arc-ocap-service] use latest utility belt(#59) 07-23
+- [arc-ocap-service] Remove ocap_gen and use arc-ocap-schema to generate codes.(#58) 07-23
+- [arc-ocap-service] fix empty block issue(#57) 07-21
+- [arc-ocap-service] use newly generated resolver name(#56) 07-20
+- [arc-ocap-service] Enable more fields in queries: miner, reward, medianTime and so on.(#55) 07-14
+- [arc-ocap-service] Feature/ch530/fix account query issue(#54) 07-12
+- [arc-ocap-service] fix from_height, from_index query order issue(#53) 07-10
+- [arc-ocap-service] use SCALAR type for datetime(#52) 07-10
+- [arc-ocap-service] fix fees_overweight(#51) 07-09
+- [arc-ocap-service] fix type issue and lint errors(#50) 07-09
+- [arc-ocap-service] use rpm2cpio(#49) 07-09
+- [arc-ocap-service] starting from 0.18.0, github release shall be usable(#48) 07-09
+- [arc-ocap-service] fix concache name(#47) 07-08
+- [arc-ocap-service] fix goldorin version(#46) 07-08
+- [arc-ocap-service] send query metrics to datadog(#45) 07-08
+- [arc-ocap-service] fix input/output issue(#44) 07-08
+- [arc-ocap-service] use goldorin for all queries.(#43) 07-08
+- [arc-ocap-service] Feature/ch478/use aodl for ocap service(#42) 07-06
+- [arc-ocap-playground] ethereum support(#71) 07-31
+- [arc-ocap-playground] Integrate storybook for styling guide(#69) 07-31
+- [arc-ocap-playground] Once you switch to graph mode, the playground is complete broken, have to refresh(#66) 07-31
+- [arc-ocap-playground] open documentation link in new tab(#62) 07-30
+- [arc-ocap-playground] docs link back issue(#61) 07-31
+- [arc-ocap-playground] add docs link in menu(#60) 07-30
+- [arc-ocap-playground] Revert "Revert "Integrate swift codegen with playbook""(#57) 07-30
+- [arc-ocap-playground] Revert "Integrate swift codegen with playbook"(#56) 07-26
+- [arc-ocap-playground] Integrate swift codegen with playbook(#55) 07-26
+- [arc-ocap-playground] separate playground and playbook(#54) 07-26
+- [arc-ocap-playground] Custom ui for graphiql and some tweaks(#53) 07-19
+- [arc-ocap-playground] Always use latest playbook data from sever(#52) 07-18
+- [arc-ocap-playground] refactor: using styled-components(#50) 07-18
+- [arc-ocap-playground] support old playbook format(#49) 07-17
+- [arc-ocap-playground] refined playbook ui/ux(#48) 07-16
+- [arc-ocap-playground] fix browser tab frozen bug(#47) 07-11
+- [arc-ocap-playground] disable raven error reporting temporaly for debugging(#46) 07-11
+- [arc-ocap-playground] Improve chart view interactity and sizing(#45) 07-11
+- [arc-ocap-playground] visualize transactions using sankey diagram(#44) 07-10
+- [arc-ocap-playground] bump version(#43) 07-09
+- [arc-ocap-playground] Revert "improve tableview/tooltip basic block list visual"(#42) 07-09
+- [arc-ocap-playground] improve tableview/tooltip basic block list visual(#41) 07-09
+- [arc-ocap-playground] wrong input will cause Javascript error in JSON area(#40) 07-10
+- [arc-ocap-playground] add unit tests(#38) 07-04
+- [arc-ocap-playground] update google analytics integration to track client side page navigation and events(#37) 07-04
+- [arc-ocap-playground] optimize table view(#36) 07-05
+- [arc-ocap-playground] update eslint command to forbidden warnings(#35) 07-03
+- [arc-ocap-playground] use axios to replace fetch(#34) 07-03
+- [goldorin] provide field context for field resolver(#26) 07-29
+- [goldorin] move dynamic module out and update elixir(#25) 07-27
+- [goldorin] allow table name for type(#24) 07-24
+- [goldorin] support trigger(#23) 07-24
+- [goldorin] use mix deps(#22) 07-23
+- [goldorin] support autogenerate key and some utility functions(#21) 07-23
+- [goldorin] remove unrelated functions(#20) 07-23
+- [goldorin] purify goldorin - removed unrelated functions to utility belt(#19) 07-23
+- [goldorin] generate unique_constaint and make the required constraint correct.(#18) 07-22
+- [goldorin] support upload and smallint(#17) 07-22
+- [goldorin] support smallint and upload(#16) 07-21
+- [goldorin] Auto generate changeset method.(#15) 07-21
+- [goldorin] goldorin shall generate better resolver names(#14) 07-20
+- [goldorin] shall remove empty schema when creating it(#13) 07-16
+- [goldorin] support mutation and subscription(#12) 07-16
+- [goldorin] fix repo one issue(#11) 07-12
+- [goldorin] support creating db only data types(#10) 07-12
+- [goldorin] should not limit final result(#9) 07-10
+- [goldorin] use datatime as scalar type(#8) 07-10
+- [goldorin] put query name into metadata(#7) 07-08
+- [goldorin] generate resolver for field(#6) 07-08
+- [goldorin] function list shall be unique(#5) 07-07
+- [goldorin] Bugfix/ocap bugs(#4) 07-06
+- [goldorin] Feature/make page info default(#3) 07-06
+- [goldorin] support basic gql query functionalities(#2) 07-05
+- [goldorin] support all existing code generation methods.(#1) 07-05
+- [arc-infra-ansible] support ocap service phoenix version(#50) 07-31
+- [arc-infra-ansible] Bake AMI for block listener(#49) 07-31
+- [arc-infra-ansible] allow node auto connect(#48) 07-31
+- [arc-infra-ansible] support eth rpc(#47) 07-30
+- [arc-infra-ansible] fix auth service deployment issues(#46) 07-28
+- [arc-infra-ansible] support auth service(#45) 07-26
+- [arc-infra-ansible] Add ocap playbook deploy script(#44) 07-26
+- [arc-infra-ansible] Add boto package to ansible script(#43) 07-20
+- [arc-infra-ansible] support airflow(#42) 07-17
+- [arc-infra-ansible] use when rather than run_once(#41) 07-10
+- [arc-infra-ansible] create sentry release(#40) 07-09
+- [arc-infra-ansible] do not build from source, use the github release assets after v0.18.1 for ocap_service(#39) 07-09
+- [arc-infra-ansible] support pre_build hook(#38) 07-08
+- [arc-infra-ansible] Bug/ch486/ocap cert cannot be recognized(#37) 07-06
+- [arc-infra-ansible] update exchange ip(#36) 07-04
+- [arc-infra-ansible] support clearing nginx cache after ocap deployment(#35) 07-04
+- [arc-infra-ansible] Deploy block-indexer for Ethereum.(#34) 07-04
+- [arc-infra-ansible] fix redirect(#33) 07-03
+- [arc-infra-ansible] serve the docs(#32) 07-01
+- [GitCMS] CoinVoice Interview(#41) 07-31
+- [GitCMS] Tech Q&A 0725(#40) 07-31
+- [GitCMS] News ding lei onboard(#39) 07-31
+- [GitCMS] Welcome to the world of blockchain(#38) 07-31
+- [GitCMS] The English version of PR release of OCAP Playground(#37) 07-28
+- [GitCMS] Update Q&A Image(#36) 07-25
+- [GitCMS] Tech q&a0718(#35) 07-25
+- [GitCMS] Blockchain star award(#34) 07-25
+- [GitCMS] 文件名称修正(#33) 07-20
+- [GitCMS] 彭博社报道(#32) 07-20
+- [GitCMS] 链闻活动预告(#31) 07-20
+- [GitCMS] eventDate, eventName parament added in event post frontmatter(#30) 07-19
+- [GitCMS] 7月11日技术问答记录(#29) 07-19
+- [GitCMS] OCAP全球巡讲启动(#28) 07-19
+- [GitCMS] 越南活动快讯(#27) 07-11
+- [GitCMS] No list image for techqa0620(#23) 07-19
+- [arcblock-android-sdk] make corekitpagedviewmodel be used easier.(#21) 07-25
+- [arcblock-android-sdk] add data mapper and support hanle repeat list data with diffutil.(#20) 07-20
+- [arcblock-android-sdk] write corekit readme_cn(#19) 07-19
+- [arcblock-android-sdk] enable corekit viewmodel init with default abcorekitclient(#18) 07-16
+- [arcblock-android-sdk] abstract a datasource object for corekit with livedata and viewmodel(#17) 07-16
+- [arcblock-android-sdk] query support page.(#16) 07-12
+- [arcblock-android-sdk] fix make doc breaks.(#15) 07-12
+- [arcblock-android-sdk] add more page for android sdk demo.(#14) 07-12
+- [arcblock-android-sdk] add coverage report for android.(#13) 07-09
+- [arcblock-android-sdk] add ui test for android.(#12) 07-09
+- [arcblock-android-sdk] enable ssl for android https request.(#11) 07-09
+- [arcblock-android-sdk] add funny queries to corekit.(#10) 07-06
+- [arcblock-android-sdk] make sdk demo implementation s3 maven repo(#9) 07-04
+- [arcblock-android-sdk] test upload library to s3.(#8) 07-03
+- [arcblock-android-sdk] sync new btc schema.json and add abcorekitclient to the library.(#7) 07-03
+- [accelerator] commit all-hands people slides(#60) 07-28
+- [accelerator] Update 07-26-2018.md(#59) 07-27
+- [accelerator] fix upload video issue(#58) 07-28
+- [accelerator] update slides for 7/19(#57) 07-20
+- [accelerator] Update 07-19-2018.md(#56) 07-20
+- [accelerator] BBL for introduction of spark(#55) 07-20
+- [accelerator] add arcblock 101 slide(#54) 07-17
+- [accelerator] add 2018 internet report(#53) 07-16
+- [accelerator] Update 07-12-2018.md(#52) 07-16
+- [accelerator] Chore/add slides(#51) 07-06
+- [accelerator] Update 07-05-2018.md(#50) 07-06
+- [accelerator] add playground tech debts todo list(#49) 07-04
+- [accelerator] Rename ADDL to ATDL and add more details.(#48) 07-04
+- [accelerator] add Q318 roadmap draft(#47) 07-04
+- [accelerator] add writing slide(#46) 07-03
+- [arcblock-ios-sdk] provide convinient initializer in ABSDKClient(#23) 07-30
+- [arcblock-ios-sdk] update corekit document(#22) 07-27
+- [arcblock-ios-sdk] provide error handling interface(#21) 07-23
+- [arcblock-ios-sdk] support calculate row changes for tableview/collection to update dynamically(#20) 07-20
+- [arcblock-ios-sdk] complete the demo with richest account query support(#19) 07-19
+- [arcblock-ios-sdk] codegen supports pagination(#18) 07-17
+- [arcblock-ios-sdk] more pagination support in demo(#17) 07-13
+- [arcblock-ios-sdk] fix paged data source bugs(#16) 07-12
+- [arcblock-ios-sdk] add pagination support(#15) 07-12
+- [arcblock-ios-sdk] add block detail and transaction detail page to demo(#14) 07-11
+- [arcblock-ios-sdk] migrate data sources to depend on ABSDKClient(#13) 07-09
+- [arcblock-ios-sdk] implement ABSDKClient with apollo(#12) 07-02
+- [arc-infra-staging] add api service(#35) 07-31
+- [arc-infra-staging] kinesis for analytics event(#33) 07-28
+- [arc-infra-staging] support service vpc and blockchain vpc peering and allow service vpc to access blockchain vpc(#32) 07-28
+- [arc-infra-staging] add auth service(#31) 07-28
+- [arc-infra-staging] add runscope terraform support(#30) 07-25
+- [arc-infra-staging] add beijing office ip(#29) 07-17
+- [arc-infra-staging] add sangsang(#28) 07-15
+- [arc-infra-staging] use correct airflow ami(#27) 07-13
+- [arc-infra-staging] support airflow(#26) 07-13
+- [arc-infra-staging] Add AMI for block-indexer instance.(#25) 07-03
+- [arc-infra-staging] added tags to basic-server(#24) 07-03
+- [arc-infra-staging] Add module for Ethereum indexer.(#22) 07-03
+- [website_dev] update dependencies(#158) 07-31
+- [website_dev] add tiltle and descripition in some pages for metadata(#157) 07-31
+- [website_dev] update dependency version(#156) 07-28
+- [website_dev] content-refactor(#155) 07-28
+- [website_dev] integrate with theme build pipeline(#153) 07-26
+- [website_dev] adding engineering blog(#152) 07-20
+- [website_dev] Add minify module(#151) 07-20
+- [website_dev] adding haloblock as partner(#149) 07-06
+- [website_dev] put ocap-playground link in original text(#148) 07-05
+- [website_dev] update screenshort for ocap content(#146) 07-03
+- [website_dev] update ocap screenshort(#145) 07-02
+- [website_dev] update ocap-playground content for multi image in image_hero(#144) 07-01
+- [arcblock_website_theme] fix feature section image erro in ch lang(#95) 07-31
+- [arcblock_website_theme] code refactor(#94) 07-28
+- [arcblock_website_theme] improve website performance(#93) 07-26
+- [arcblock_website_theme] code-refactor(#92) 07-20
+- [arcblock_website_theme] i18n ch.yaml update(#91) 07-19
+- [arcblock_website_theme] event-calendar section added in partial(#90) 07-19
+- [arcblock_website_theme] fix mobile view in sidebar_doc,  add sidebar_apidoc(#89) 07-19
+- [arcblock_website_theme] single event template added(#88) 07-11
+- [arcblock_website_theme] put ocap-playground link in original text(#87) 07-05
+- [arcblock_website_theme] add 3 image option in ocap-playground page image_hero(#86) 07-01
+- [arcblock_website_theme] Need asset manager to combine all our CSS, Javascript and minify them to improve web performance(#69) 07-30
+- [arc-infra-modules] support api service(#35) 07-31
+- [arc-infra-modules] add kinesis support(#33) 07-28
+- [arc-infra-modules] allow service vpc to access blockchain vpc(#32) 07-28
+- [arc-infra-modules] reorg the security groups(#31) 07-26
+- [arc-infra-modules] support auth service(#30) 07-25
+- [arc-infra-modules] add runscope terrraform and ocap-api-test(#29) 07-25
+- [arc-infra-modules] provision airflow service(#28) 07-13
+- [arc-infra-modules] added tags to basic-server(#27) 07-03
+- [arc-infra-modules] Add module for Ethereum Indexer.(#26) 07-01
+- [arc-exchange-data] changed datadog tags format(#16) 07-06
+- [arc-exchange-data] added datadog tags(#15) 07-06
+- [arc-exchange-data] updated datadog tags(#14) 07-06
+- [arc-exchange-data] fixed datadog tags issue(#13) 07-06
+- [arc-exchange-data] sent metrics to datadog(#12) 07-05
+- [arc-data] Fix inconsistency in data examples(#5) 07-14
+- [arc-data] add more events(#4) 07-10
+- [arc-data] Data event definition and examples(#3) 07-10
+- [arc-data] Add the complete defnition for data event and the first example(#2) 07-03
+- [arc-block-indexer] Execute mix local.hex when build stating/prod(#5) 07-03
+- [arc-block-indexer] Change the type of difficulty and totalDifficulty to integer(#4) 07-03
